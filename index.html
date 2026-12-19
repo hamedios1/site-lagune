@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Studio Lagune</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <meta name="description" content="Création de sites web pour commerces, restaurants et écoles à Cotonou. Sites rapides, adaptés au téléphone, avec contact WhatsApp.">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="#accueil" class="logo" aria-label="Studio Lagune, retour en haut">
+        <span class="logo__mark" aria-hidden="true"></span>
+        Studio Lagune
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#projets" class="nav__link">Projets</a>
+        <a href="#tarifs" class="nav__link">Tarifs</a>
+        <a href="#methode" class="nav__link">Méthode</a>
+        <a href="#contact" class="nav__link nav__cta">Demander un devis</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Changer de thème">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+  
+    <section class="hero" id="accueil">
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Développeur web · Cotonou</p>
+          <h1 class="hero__title">
+            Vos clients vous cherchent sur leur téléphone.
+            <span class="hero__highlight">Soyez là.</span>
+          </h1>
+          <p class="hero__lead">
+            Je crée des sites rapides et simples pour les <strong id="typed">restaurants</strong>
+            de Cotonou et d'ailleurs : vos horaires, vos prix, vos photos, et un bouton WhatsApp
+            pour recevoir les commandes.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">Parler de mon projet</a>
+            <a href="#projets" class="btn btn--ghost">Voir les réalisations</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong class="counter" data-target="7">0</strong> jours pour un site vitrine</li>
+            <li><strong class="counter" data-target="100">0</strong>% adapté au mobile</li>
+            <li><strong>FCFA</strong> paiement Mobile Money accepté</li>
+          </ul>
+        </div>
+
+        
+        <div class="hero__visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__screen">
+              <div class="mini__bar"></div>
+              <div class="mini__hero">
+                <span class="mini__tag">Ouvert · 11h–23h</span>
+                <span class="mini__title">Chez Maman Afi</span>
+                <span class="mini__sub">Amiwo, poisson braisé, ablo</span>
+              </div>
+              <div class="mini__grid">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="mini__wa">Commander sur WhatsApp</div>
+            </div>
+          </div>
+          <div class="float-card float-card--a">
+            <span class="dot dot--ok"></span> Nouvelle commande reçue
+          </div>
+          <div class="float-card float-card--b">
+            Trouvé sur Google : <strong>« restaurant Fidjrossè »</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Services</p>
+          <h2 class="section__title">Ce que je peux faire pour votre activité</h2>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 21h8M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Site vitrine</h3>
+            <p>Une présence claire sur internet : qui vous êtes, où vous trouver, comment vous joindre. Idéal pour démarrer.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 6h16l-2 10H6L4 6Zm0 0L3 3H1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="8" cy="20" r="1.6" fill="currentColor"/><circle cx="16" cy="20" r="1.6" fill="currentColor"/></svg>
+            </div>
+            <h3>Boutique en ligne</h3>
+            <p>Catalogue de produits, panier et commande par WhatsApp ou paiement Mobile Money (MTN MoMo, Moov Money).</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Réservations</h3>
+            <p>Vos clients réservent une table, un rendez-vous ou une chambre en ligne, même quand vous êtes fermé.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Maintenance</h3>
+            <p>Mise à jour des prix et des photos, sauvegardes, nom de domaine et hébergement : je m'en occupe.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section--alt" id="projets">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Réalisations</p>
+          <h2 class="section__title">Projets de démonstration</h2>
+          <p class="section__intro">Des exemples conçus pour montrer ce qu'un site peut apporter à chaque type d'activité.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrer les projets">
+          <button class="filter is-active" type="button" data-filter="tous">Tous</button>
+          <button class="filter" type="button" data-filter="restauration">Restauration</button>
+          <button class="filter" type="button" data-filter="commerce">Commerce</button>
+          <button class="filter" type="button" data-filter="services">Services</button>
+        </div>
+
+        <div class="projects" id="projects">
+          <article class="project" data-category="restauration">
+            <div class="project__thumb thumb--food">
+  <img src="images/plat1.jpg"
+       alt="Aperçu du site Maquis Le Palmier : menu et commande WhatsApp" width="800" height="500" loading="lazy">
+</div>
+            <div class="project__body">
+              <span class="tag">Restauration</span>
+              <h3>Maquis Le Palmier</h3>
+              <p>Menu du jour, galerie de plats et commande en un clic sur WhatsApp.</p>
+            </div>
+          </article>
+
+          <article class="project" data-category="commerce">
+            <div class="project__thumb thumb--wax">
+              <img src="images/pagnes.jpg"alt="Aperçu du site Wax &amp; Pagnes : catalogue de tissus avec prix au mètre" width="800" height="500" loading="lazy">
+            </div>
+            <div class="project__body">
+              <span class="tag">Commerce</span>
+              <h3>Wax &amp; Pagnes Dantokpa</h3>
+              <p>Catalogue de tissus avec prix au mètre et filtre par motif.</p>
+            </div>
+          </article>
+
+          <article class="project" data-category="services">
+            <div class="project__thumb thumb--school">
+              <img src="https://images.unsplash.com/photo-1473649085228-583485e6e4d7?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=70"
+                   onerror="this.onerror=null; this.src='images/ecole.svg'" alt="Aperçu du site Cours du Soir Akpakpa : emploi du temps" width="800" height="500" loading="lazy">
+            </div>
+            <div class="project__body">
+              <span class="tag">Services</span>
+              <h3>Cours du Soir Akpakpa</h3>
+              <p>Présentation des classes, emploi du temps et formulaire d'inscription.</p>
+            </div>
+          </article>
+
+          <article class="project" data-category="commerce">
+            <div class="project__thumb thumb--auto">
+              <img src="images/occasion.jpg" alt="Aperçu du site Auto Occasion Bénin : annonces de voitures" width="800" height="500" loading="lazy">
+            </div>
+            <div class="project__body">
+              <span class="tag">Commerce</span>
+              <h3>Auto Occasion Bénin</h3>
+              <p>Annonces de véhicules avec recherche par marque, prix et kilométrage.</p>
+            </div>
+          </article>
+
+          <article class="project" data-category="services">
+            <div class="project__thumb thumb--salon">
+              <img src="images/tresse.jpg"alt="Aperçu du site Belle Tresse : tarifs et prise de rendez-vous" width="800" height="500" loading="lazy">
+            </div>
+            <div class="project__body">
+              <span class="tag">Services</span>
+              <h3>Salon Belle Tresse</h3>
+              <p>Liste des coiffures avec tarifs et prise de rendez-vous en ligne.</p>
+            </div>
+          </article>
+
+          <article class="project" data-category="restauration">
+            <div class="project__thumb thumb--bakery">
+             <img src="images/boulangerie.jpg" alt="Aperçu du site Boulangerie du Port : précommande de pain" width="800" height="500" loading="lazy">
+            </div>
+            <div class="project__body">
+              <span class="tag">Restauration</span>
+              <h3>Boulangerie du Port</h3>
+              <p>Précommande de pain et de gâteaux à retirer le matin.</p>
+            </div>
+          </article>
+        </div>
+        <p class="credits">Photos : Unsplash (Mourad Harkat, WyteShot, Doug Linstedt, Vincent Raine, Matthew Henry, Clément Proust).</p>
+      </div>
+    </section>
+
+    
+    <section class="section" id="tarifs">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Tarifs</p>
+          <h2 class="section__title">Des prix clairs, en FCFA</h2>
+        </div>
+
+        <div class="pricing">
+          <article class="plan">
+            <h3>Démarrage</h3>
+            <p class="plan__price"><span class="mono">120 000</span> FCFA</p>
+            <ul>
+              <li>Site d'une page</li>
+              <li>Bouton WhatsApp et appel</li>
+              <li>Carte Google Maps</li>
+              <li>Livré en 7 jours</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost" data-plan="Démarrage">Choisir</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Le plus demandé</span>
+            <h3>Pro</h3>
+            <p class="plan__price"><span class="mono">250 000</span> FCFA</p>
+            <ul>
+              <li>Jusqu'à 5 pages</li>
+              <li>Galerie photos et menu / catalogue</li>
+              <li>Formulaire de contact</li>
+              <li>Référencement Google de base</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary" data-plan="Pro">Choisir</a>
+          </article>
+
+          <article class="plan">
+            <h3>Boutique</h3>
+            <p class="plan__price"><span class="mono">450 000</span> FCFA</p>
+            <ul>
+              <li>Catalogue de produits</li>
+              <li>Panier et commande</li>
+              <li>Paiement Mobile Money</li>
+              <li>Formation pour gérer vos produits</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost" data-plan="Boutique">Choisir</a>
+          </article>
+        </div>
+
+      
+        <div class="estimator">
+          <div class="estimator__form">
+            <h3>Estimez votre budget</h3>
+            <label for="pages" class="field__label">Nombre de pages : <output id="pagesOut">3</output></label>
+            <input type="range" id="pages" min="1" max="10" value="3">
+
+            <fieldset class="options">
+              <legend class="field__label">Options</legend>
+              <label class="check"><input type="checkbox" id="optBooking" value="60000"> Réservation en ligne <span class="mono">+60 000</span></label>
+              <label class="check"><input type="checkbox" id="optShop" value="150000"> Vente en ligne <span class="mono">+150 000</span></label>
+              <label class="check"><input type="checkbox" id="optDomain" value="25000" checked> Nom de domaine .bj ou .com (1 an) <span class="mono">+25 000</span></label>
+              <label class="check"><input type="checkbox" id="optMaint" value="15000"> Maintenance mensuelle <span class="mono">+15 000/mois</span></label>
+            </fieldset>
+          </div>
+          <div class="estimator__result" aria-live="polite">
+            <p class="estimator__label">Estimation</p>
+            <p class="estimator__total"><span id="total" class="mono">0</span> FCFA</p>
+            <p class="estimator__note" id="totalNote">Prix indicatif, confirmé après notre premier échange.</p>
+            <a href="#contact" class="btn btn--primary" id="useEstimate">Envoyer cette estimation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section--alt" id="methode">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Méthode</p>
+          <h2 class="section__title">De la première discussion à la mise en ligne</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <h3>On discute</h3>
+            <p>Un appel ou un message WhatsApp pour comprendre votre activité et vos clients.</p>
+          </li>
+          <li class="step reveal">
+            <h3>Je propose une maquette</h3>
+            <p>Vous voyez à quoi ressemblera le site avant que je le construise.</p>
+          </li>
+          <li class="step reveal">
+            <h3>Je construis le site</h3>
+            <p>Vous suivez l'avancement et demandez les changements au fur et à mesure.</p>
+          </li>
+          <li class="step reveal">
+            <h3>Mise en ligne</h3>
+            <p>Le site est publié sur votre nom de domaine. Je vous montre comment le mettre à jour.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    
+    <section class="section" id="faq">
+      <div class="wrap wrap--narrow">
+        <div class="section__head">
+          <p class="eyebrow">Questions fréquentes</p>
+          <h2 class="section__title">Avant de commencer</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Comment se passe le paiement ?</summary>
+            <p>50 % au démarrage, 50 % à la mise en ligne. Mobile Money, virement ou espèces.</p>
+          </details>
+          <details>
+            <summary>Je n'ai pas encore de photos ni de textes. C'est un problème ?</summary>
+            <p>Non. Je vous aide à rédiger les textes et je peux utiliser des photos prises avec votre téléphone.</p>
+          </details>
+          <details>
+            <summary>Est-ce que je pourrai modifier le site moi-même ?</summary>
+            <p>Oui, pour les prix, les horaires et les photos. Je vous forme pendant une séance d'une heure.</p>
+          </details>
+          <details>
+            <summary>Combien coûte l'hébergement ?</summary>
+            <p>Comptez entre 20 000 et 40 000 FCFA par an selon l'hébergeur et le nom de domaine choisis.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="section contact" id="contact">
+      <div class="wrap contact__inner">
+        <div class="contact__text">
+          <p class="eyebrow eyebrow--light">Contact</p>
+          <h2 class="section__title">Parlons de votre projet</h2>
+          <p>Remplissez le formulaire : il prépare un message WhatsApp avec toutes vos informations. Vous n'avez plus qu'à l'envoyer.</p>
+          <div class="contact__line">
+            <span>WhatsApp / Tél.</span>
+            <strong id="phone" class="mono">+229 01 58 49 18 17</strong>
+            <button type="button" class="copy-btn" id="copyPhone">Copier</button>
+          </div>
+          <div class="contact__line">
+            <span>E-mail</span>
+            <strong class="mono">togbehamed57@gmail.com</strong>
+          </div>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Votre nom</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Ex. : Afi Houénou">
+            <small class="error" id="nameError"></small>
+          </div>
+          <div class="field">
+            <label for="business">Votre activité</label>
+            <select id="business" name="business">
+              <option value="">Choisir…</option>
+              <option>Restaurant / maquis</option>
+              <option>Boutique / commerce</option>
+              <option>École / formation</option>
+              <option>Salon / beauté</option>
+              <option>Autre</option>
+            </select>
+            <small class="error" id="businessError"></small>
+          </div>
+          <div class="field">
+            <label for="plan">Formule souhaitée</label>
+            <select id="plan" name="plan">
+              <option>Je ne sais pas encore</option>
+              <option>Démarrage</option>
+              <option>Pro</option>
+              <option>Boutique</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Décrivez votre activité et ce que vous attendez du site."></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Préparer mon message</button>
+          <div class="form__success" id="formSuccess" hidden>
+            <p>Votre message est prêt.</p>
+            <a id="waLink" class="btn btn--wa" href="#" target="_blank" rel="noopener">Ouvrir WhatsApp</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year"></span> Studio Lagune · Cotonou, Bénin</p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
